@@ -1,26 +1,26 @@
 class Astrofetch < Formula
   desc "ScreenFetch-inspired terminal app with procedural astrophysical ASCII art"
   homepage "https://github.com/elacerda/astrofetch"
-  version "1.0.0"
+  version "1.0.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/elacerda/astrofetch/releases/download/v1.0.0/astrofetch-v1.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "c2fce2520b51adb8f5c1671627512561dcde6672c20ff0b8d8bf77e6b2dc1f3c"
+      url "https://github.com/elacerda/astrofetch/releases/download/v1.0.1/astrofetch-v1.0.1-aarch64-apple-darwin.tar.gz"
+      sha256 "9a7d0c41d27cb17f0d2a94323c8918c23f7c7fffbe278246e420b123536d9b0d"
     else
-      url "https://github.com/elacerda/astrofetch/releases/download/v1.0.0/astrofetch-v1.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "10c85d3a300dd9e15ec97740b7d675ffee2dc8a625417a34de15d09c31c78bc9"
+      url "https://github.com/elacerda/astrofetch/releases/download/v1.0.1/astrofetch-v1.0.1-x86_64-apple-darwin.tar.gz"
+      sha256 "52f3133f87a4add5025a0cc0f94dc78460e62ca9236db7011f8ebd1a90a76332"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/elacerda/astrofetch/releases/download/v1.0.0/astrofetch-v1.0.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d2e8bd0e5afb191f5da10299e650bf8a31c10fae2e53e2d3e15d2acbba795d03"
+      url "https://github.com/elacerda/astrofetch/releases/download/v1.0.1/astrofetch-v1.0.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7819228abacafb32b13d00de9dc2d7f725ba3bc3710d85bd3bb39213a0b7f77d"
     else
-      url "https://github.com/elacerda/astrofetch/releases/download/v1.0.0/astrofetch-v1.0.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9624d694dfb5cf516ae8e3bc25ccf8badbd7df42fd3bbd24f332f4a4577b4ca7"
+      url "https://github.com/elacerda/astrofetch/releases/download/v1.0.1/astrofetch-v1.0.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "acaf6991e46ffda6381ad0c08425aacfda35af540d041a8af24bf5d98f2ecd43"
     end
   end
 
@@ -29,6 +29,6 @@ class Astrofetch < Formula
   end
 
   test do
-    assert_match "astrofetch 1.0.0", shell_output("#{bin}/astrofetch --version")
+    assert_match "astrofetch 1.0.1", shell_output("#{bin}/astrofetch --version")
   end
 end
